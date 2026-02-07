@@ -1,0 +1,322 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    font-family: sans-serif;
+    box-sizing: border-box;
+    text-decoration: none;
+}
+
+header{
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    border-top: 1px solid #ccc;
+    border-bottom: 1px solid #ccc;
+}
+
+.headerLeft{
+    display: flex;
+    align-items: center;
+}
+
+.logo{
+    padding: 24px 30px;
+    border-right: 20px;
+}
+
+.headerAddress{
+    padding: 20px 30px;
+}
+
+.headerAddress h3{
+    font-size: 18px;
+    margin-bottom: 5px;
+}
+
+.headerAddress p{
+    font-size: 14px;
+}
+
+.searchBox{
+    flex-grow: 1;
+    background-color: #f8f8f8;
+    display: flex;
+    border-radius: 15px;
+    border: 1px solid #f4f4f4;
+}
+
+.searchBox button{
+    padding: 15px;
+    border: none;
+    background-color: transparent;
+}
+
+.searchBox input{
+    flex-grow: 1;
+    cursor: pointer;
+    border: none;
+    background-color: transparent;
+}
+
+.searchBox input:focus{
+    outline: none;
+}
+
+.headerBtn{
+    display: flex;
+    gap: 30px;
+    margin-right: 40px;
+}
+
+.headerBtn button{
+    font-size: 16px;
+    padding: 15px;
+    background-color:transparent;
+    border: none;
+    cursor: pointer;
+   
+}
+
+.headerBtn button:last-child{
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+
+    background-color: rgb(12, 131, 30);
+}
+
+.bannerSection{
+    margin: auto;
+    max-width: 1280px;
+}
+
+.bannerSection img{
+    width: 100%;
+}
+
+.orderBanner{
+    display: flex;
+    max-width: 1280px;
+    margin: auto;
+}
+
+.orderBannerItem{
+    flex-basis: 28%;
+    margin: 1%;
+}
+
+.orderBannerItem img{
+    width: 100%;
+}
+
+.categorySection{
+    max-width: 1280px;
+    margin: auto;
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.categoryItem{
+    flex-basis: 10%;
+
+}
+
+.categoryItem img{
+    width: 100%;
+}
+
+.headerBtn button:hover{
+    color:rgb(32, 216, 16);
+    }
+
+.headerbtn button i{
+
+    color: rgb(240, 240, 22);
+    
+    }
+
+.headerBtn button:last-child:hover{
+        background-color: rgb(240, 237, 243);
+        color:rgb(12, 131, 30);
+        
+    }
+
+.productSection {
+    position: relative;
+    max-width: 1280px;
+    margin: auto;
+}
+
+.headingRow h2{
+        font-size: 22px;
+    }
+
+.headingRow a{
+    color: #328839;
+    font-size: 18px;
+}
+
+.productRow{
+    width: 100%;
+    margin: 30px 0px;
+    display: flex;
+    gap: 2%;
+
+}
+
+.productItems{
+
+    flex-basis: 15%;
+    border-radius: 15px;
+    box-shadow: 0px 0px 10px 2px #fcfcfc;
+    margin-bottom: 20px;
+    border: 1px solid #ccc;
+}
+
+.productImg{
+
+ text-align: center;
+ padding: 15px;
+
+ 
+}
+.productImg p{
+    display: flex;
+    width: 60px;
+    gap: 5px;
+    padding: 2px;
+    justify-content: center;
+    align-items: center;
+    font-size: 12px;
+    text-align: left;
+}
+
+.productContent{
+    padding: 15px;
+    padding-top: 0px;
+}
+
+.productContent h3{
+    margin-bottom: 15px;
+    font-size: 14px;
+}
+
+.productContent p{
+    font-size: 14px;
+    color: #848080;
+}
+
+.bnt-price-outer{
+    display: flex;
+    margin-top: 15px;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.bnt-price-outer button{
+    border: 1px solid #328839;
+    padding: 5px 15px;
+    border-radius: 10px;
+    background-color: #f7fff9;
+}
+
+footer{
+    padding: 40px 0px 0px 0px;
+}
+
+.footer-mid{
+    max-width: 1280px;
+    margin: auto;
+}
+
+.footer-mid-row1{
+    width: 100%;
+    display: flex;
+    gap: 40px;
+}
+
+.footer-mid-row1-left{
+    flex-basis: 30%;
+
+
+}
+
+.footer-mid-row1-left h3{
+    margin-bottom: 20px;
+}
+
+.UseFulLinks{
+    display: flex;
+}
+
+.UseFulLinks ul{
+    flex-basis: 33%;
+    list-style: none;
+}
+
+.UseFulLinks ul li a{
+    font-size: 14px;
+    display: block;
+    color: rgb(102, 102, 102);
+    margin: 15px;
+}
+
+.footer-mid-row1-right{
+    flex-basis: 70%;
+}
+
+
+ .CategoriesHeadingRow{
+    display: flex;
+    margin-bottom: 20px;
+    gap: 15px;
+    align-items: center;
+}
+
+.footer-mid-row3 p{
+    padding: 20px 0px;
+    font-size: 14px;
+    line-height: 20px;
+    color: rgb(102, 102, 102);
+}
+
+
+.footer-mid-row2{
+    background-color: #fcfcfc;
+    width: 100%;
+    padding: 20px 0px;
+    align-items: center;
+    display: flex;
+}
+
+
+.footer-mid-row2 p{
+    flex-basis: 40%;
+    text-align: center;
+    font-size: 14px;
+}
+
+.appIcons{
+    display: flex;
+    flex-basis: 30%;
+    gap: 10px;
+    flex-basis: 30%;
+}
+
+.sLinks{
+    display: flex;
+    gap: 10px;
+}
+
+.sLinks i{
+    width: 40px;
+    color: white;
+    justify-content: center;
+    align-items: center;
+    height: 40px;
+    border-radius: 50%;
+    display: flex;
+    background-color: #1f1f1f;
+}
+
